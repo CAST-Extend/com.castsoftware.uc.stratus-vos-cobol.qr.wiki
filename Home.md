@@ -125,6 +125,16 @@ see (internal link) https://confluence.castsoftware.com/display/WwSEs/Stratus+VO
 # Limitations and potential enhancements
 
 - properties set by MAv2 : move to SDK-based extension would be a plus : this is a Work In Progress (started at least), see the Python module delivered.    
+- Standard quality rules to disable:   (could be set in the Master Files, never done...)   
+Some diagnostic rules must be disabled because they concern IBM zOS platforms, so not applicable to Stratus VOS :   
+Avoid using HANDLE ABEND   
+Avoid using HANDLE CONDITION  
+Avoid using IGNORE CONDITION   
+Never access an IMS segment with an access mode not authorized in the PCB   
+Avoid incompatible file accesses in cobol programs and DISP clauses in JCL   
+Never use non compatible statements with the CICS environment   
+Avoid using SORT   
+
 
 <a name="RNs"></a>
 # Release Notes
