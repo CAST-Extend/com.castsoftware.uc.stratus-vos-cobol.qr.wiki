@@ -56,7 +56,21 @@ Once registered, this extension is integrated to the normal process of CAST anal
 
 <a name="preparation"></a>
 ## Source preparation and analysis configuration instructions
-Perform a normal Mainframe Analyzers analysis for the COBOL part.   
+
+Perform a normal Mainframe Analyzers source code delivery and analysis for the COBOL part.   
+However, a light preprocessing may be required, depending on the code style of your application.   You can find in **TOOLS folder** a sample **preprocessor** that adapt the syntax to cope with the standard COBOL analyzer. You can adapt it or take inspiration from this code used in 2015 on AIP 7.3.6 and before.   
+
+In CMS , uncheck the default option **Platform: IBM z/OS**, at the Analysis Unit level, or Application level, or Technology Level, depending on the context.      
+As a result, the Stratus VOS COBOL Analysis will run with the following options (as seen in the Analyzr's log):    
+Source Code in Free-Form Format : 		1  
+Source code can be placed beyond column 72 : 	0  
+Exclude copybook files : 			1  
+Column of Indicator Area : 			7  
+Use source file name for programs : 		0  
+Column for Indicator Area : 			1  
+Analysis Unit description :    
+Platform: IBM z/OS : 				0       (default option unticked)  
+ 
 
 <a name="Analysis"></a>
 ## Analysis processing
@@ -148,4 +162,8 @@ Avoid using SORT
 * July 2020
 * package duplicated from 2015 work for specific customer in Spain    
 * packaging : pck for metric tree and stored procedures             
-* Tested (installation only) on AIP v8.3.25
+* Tested (end to end, on a small application of 30 programs) on AIP v8.3.25
+
+## Version 1.2.3 Release Notes  
+* July 2020
+* Added a sample preprocessor in TOOLS folder   . As such it is inactive and must be used, if needed, manually or in Tools Before Analysis.   
