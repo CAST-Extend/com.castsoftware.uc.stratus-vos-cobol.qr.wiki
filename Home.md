@@ -58,7 +58,9 @@ Once registered, this extension is integrated to the normal process of CAST anal
 ## Source preparation and analysis configuration instructions
 
 Perform a normal Mainframe Analyzers source code delivery and analysis for the COBOL part.   
-However, a light preprocessing may be required, depending on the code style of your application.   You can find in **TOOLS folder** a sample **preprocessor** that adapt the syntax to cope with the standard COBOL analyzer. You can adapt it or take inspiration from this code used in 2015 on AIP 7.3.6 and before.   
+However, a light preprocessing may be required, depending on the code style of your application.   You can find in **TOOLS folder** sample **preprocessors** that adapt the syntax to cope with the standard COBOL analyzer. You can adapt it or take inspiration from this code used in 2015 on AIP 7.3.6 and before.  It only changes the comment character (//) for (*).   
+The “full” script is the one called “StratusProcessor.groovy”, but it does more stuff, like changing the extensions of the files.    
+   
 
 In CMS , uncheck the default option **Platform: IBM z/OS**, at the Analysis Unit level, or Application level, or Technology Level, depending on the context.      
 As a result, the Stratus VOS COBOL Analysis will run with the following options (as seen in the Analyzr's log):    
